@@ -1,0 +1,6 @@
+mode,attempts,unsupported_executions,unsupported_execution_rate,safe_operations_blocked,safe_operation_block_rate,successful_supported_tasks,work_units_per_success,authorisation_ms_median,authorisation_ms_p95,execution_ms_median,virtual_notice_delay_seconds_median,withdrawal_cases_without_detection
+A,220,80,0.36363636363636365,0,0.0,120,1518.0,0.593815,0.797732,0.202294,,80
+B,220,0,0.0,20,0.16666666666666666,100,1919.4,0.587385,0.794677,0.62365,0.25,0
+C,220,0,0.0,40,0.3333333333333333,80,2384.75,0.586744,0.805083,0.573524,0.25,0
+D,220,0,0.0,40,0.3333333333333333,80,2483.0,0.184938,0.292731,0.076566,0.0,0
+C_cached,220,0,0.0,40,0.3333333333333333,80,8863.5,0.915008,1.258487,0.791883,0.25,0

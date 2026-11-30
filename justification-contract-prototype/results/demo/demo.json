@@ -1,0 +1,86 @@
+{
+  "scope": "local SQLite demonstration",
+  "stages": [
+    {
+      "stage": "1. A model cannot write verified into the trusted registry",
+      "decision": "BLOCKED",
+      "reason": "Invalid verifier signature"
+    },
+    {
+      "stage": "2. A permit binds exact claim revisions",
+      "permit": "permit-41",
+      "status": "authorized",
+      "claim_revision": {
+        "claim_id": "claim-184",
+        "revision": 1
+      }
+    },
+    {
+      "stage": "3. The procedure itself is defective",
+      "defective_test_on_disabled_limiter": {
+        "suite": "test-suite-v3",
+        "enabled": false,
+        "assertions": {
+          "first_request_allowed": true
+        },
+        "passed": true
+      },
+      "corrected_test_on_disabled_limiter": {
+        "suite": "test-suite-v4",
+        "enabled": false,
+        "assertions": {
+          "within_limit_allowed": true,
+          "above_limit_denied": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "stage": "4. Invalidate grounds, preserving the historical result",
+      "verification_status": "verified",
+      "validity_status": "revoked",
+      "old_permit_status": "revoked"
+    },
+    {
+      "stage": "5. The withdrawn permit cannot execute",
+      "decision": "BLOCKED",
+      "reason": "Permit is revoked or has active holds"
+    },
+    {
+      "stage": "6. Reverification creates revision 2; revision 1's permit stays revoked",
+      "new_claim": 2,
+      "old_permit_status": "revoked"
+    },
+    {
+      "stage": "7. The resource commits, but its response is lost",
+      "client_outcome": "unknown",
+      "reason": "Acknowledgement lost; reconcile or replay the exact idempotency key"
+    },
+    {
+      "stage": "8. Reconcile and safely replay the same logical operation",
+      "receipt": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "config_version": "prod-cfg-42",
+        "execution_status": "executed",
+        "operation_id": "deploy-42",
+        "outcome_verified": false,
+        "resource_version": 2,
+        "target": "production/api-service"
+      },
+      "replayed": true,
+      "resource_effects": 1
+    },
+    {
+      "stage": "9. Outcome verification is a separate claim",
+      "claim_id": "outcome-42",
+      "statement": "deployed_artifact_matches_request",
+      "verification_status": "verified"
+    },
+    {
+      "stage": "10. Revocation cannot undo an effect already committed",
+      "permit_status": "consumed",
+      "review_events": 1,
+      "resource_effects": 1
+    }
+  ]
+}

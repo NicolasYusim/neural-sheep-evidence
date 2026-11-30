@@ -1,0 +1,19 @@
+digraph justification_contract {
+  rankdir="LR";
+  "basis:policy.deploy-policy-v7" -> "permit:permit-41";
+  "basis:policy.deploy-policy-v7" -> "permit:permit-42";
+  "basis:production-config-42" -> "claim:prod-readiness-42@1";
+  "basis:resource-observer" -> "claim:outcome-42@1";
+  "basis:test-env-12" -> "claim:claim-184@1";
+  "basis:test-env-12" -> "claim:claim-184@2";
+  "basis:test-suite-v3" -> "claim:claim-184@1";
+  "basis:test-suite-v4" -> "claim:claim-184@2";
+  "basis:verifier.ci-runner-v3" -> "claim:claim-184@1";
+  "basis:verifier.ci-runner-v3" -> "claim:claim-184@2";
+  "basis:verifier.ci-runner-v3" -> "claim:prod-readiness-42@1";
+  "basis:verifier.resource-observer-v1" -> "claim:outcome-42@1";
+  "claim:claim-184@1" -> "permit:permit-41";
+  "claim:claim-184@2" -> "permit:permit-42";
+  "claim:prod-readiness-42@1" -> "permit:permit-41";
+  "claim:prod-readiness-42@1" -> "permit:permit-42";
+}

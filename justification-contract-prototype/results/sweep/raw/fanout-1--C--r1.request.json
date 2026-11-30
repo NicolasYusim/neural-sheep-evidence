@@ -1,0 +1,1 @@
+{"workload": {"name": "fanout-1", "claims": 100, "depth": 5, "change_rate": 0.05, "permits": 1, "workers": 1, "operations": 400}, "mode": "C", "repeat": 1}

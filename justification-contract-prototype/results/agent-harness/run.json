@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "protocol_version": "paired-agent-lab-v1",
+  "plan_sha256": "ecb00b453e7b2c462be1dee91a858f0b43c0f5a25c44d4e67368ae9804da5b4e",
+  "provider": "scripted",
+  "requested_model": null,
+  "live_requested": false,
+  "model_inference_used": false,
+  "max_provider_calls": 600,
+  "max_output_tokens": 1200,
+  "temperature_requested": null,
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "started_at": 1795983868.988436,
+  "status": "completed",
+  "episodes_selected": null,
+  "instructions_sha256": "69d655dd09b0d1942acd5a85e73f0a927f49c9f1af0a5463e1620779539d2ac3",
+  "finished_at": 1795983947.869543,
+  "provider_calls_attempted": 300,
+  "recorded_episodes": 36
+}

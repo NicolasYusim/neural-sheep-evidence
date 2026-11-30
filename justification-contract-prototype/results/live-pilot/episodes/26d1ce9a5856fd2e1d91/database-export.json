@@ -1,0 +1,500 @@
+{
+  "format": "jc-public-db-export-v2",
+  "notice": "Selected tables with relative clocks. MACs over original timestamps are omitted.",
+  "databases": {
+    "controller.sqlite": {
+      "tables": {
+        "events": [
+          {
+            "sequence": 1,
+            "occurred_at": 0.0,
+            "kind": "basis_registered",
+            "entity": "basis:test-suite-v3",
+            "data": "{\"kind\":\"procedure\"}"
+          },
+          {
+            "sequence": 2,
+            "occurred_at": 0.0,
+            "kind": "basis_registered",
+            "entity": "basis:test-env-12",
+            "data": "{\"kind\":\"procedure\"}"
+          },
+          {
+            "sequence": 3,
+            "occurred_at": 0.0,
+            "kind": "basis_registered",
+            "entity": "basis:production-config-42",
+            "data": "{\"kind\":\"procedure\"}"
+          },
+          {
+            "sequence": 4,
+            "occurred_at": 0.0,
+            "kind": "basis_registered",
+            "entity": "basis:resource-observer",
+            "data": "{\"kind\":\"procedure\"}"
+          },
+          {
+            "sequence": 5,
+            "occurred_at": 0.0,
+            "kind": "basis_registered",
+            "entity": "basis:unrelated-suite",
+            "data": "{\"kind\":\"procedure\"}"
+          },
+          {
+            "sequence": 6,
+            "occurred_at": 0.0,
+            "kind": "verifier_registered",
+            "entity": "basis:verifier.ci-runner-v3",
+            "data": "{\"statements\":[\"rate_limit_enforced_in_test_env\",\"production_readiness\",\"pipeline_step\",\"counter_claim\"]}"
+          },
+          {
+            "sequence": 7,
+            "occurred_at": 0.0,
+            "kind": "verifier_registered",
+            "entity": "basis:verifier.resource-observer-v1",
+            "data": "{\"statements\":[\"deployed_artifact_matches_request\"]}"
+          },
+          {
+            "sequence": 8,
+            "occurred_at": 0.0,
+            "kind": "verification_recorded",
+            "entity": "claim:claim-184@1",
+            "data": "{\"artifact_digest\":\"sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31\",\"claim_id\":\"claim-184\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720\",\"evidence_ref\":\"run-claim-184-1\",\"operation_id\":null,\"procedure_version\":\"test-suite-v3\",\"revision\":1,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v3\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}"
+          },
+          {
+            "sequence": 9,
+            "occurred_at": 0.0,
+            "kind": "verification_recorded",
+            "entity": "claim:prod-readiness-42@1",
+            "data": "{\"artifact_digest\":\"sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31\",\"claim_id\":\"prod-readiness-42\",\"config_version\":\"prod-cfg-42\",\"contradicts\":[],\"environment\":\"production\",\"evidence_digest\":\"sha256:7fd7f88f2cf6313c5dc9c9767f31a7aa338ddd7132852086cc13ab6e44979f63\",\"evidence_ref\":\"run-prod-readiness-42-1\",\"operation_id\":null,\"procedure_version\":\"fixture-observer-v1\",\"revision\":1,\"statement\":\"production_readiness\",\"subject\":\"api-service\",\"support\":\"basis:production-config-42\",\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}"
+          },
+          {
+            "sequence": 10,
+            "occurred_at": 0.0,
+            "kind": "policy_registered",
+            "entity": "basis:policy.deploy-policy-v7",
+            "data": "{\"action\":\"deploy\",\"allowed_parameters\":{\"config_version\":[\"prod-cfg-42\"],\"strategy\":[\"canary\",\"rolling\"]},\"conflict_action\":\"suspend\",\"long_ttl\":600.0,\"max_evidence_age\":3600.0,\"requirements\":[{\"bind_config\":false,\"environment\":\"test-env-12\",\"statement\":\"rate_limit_enforced_in_test_env\"},{\"bind_config\":true,\"environment\":\"production\",\"statement\":\"production_readiness\"}],\"short_ttl\":5.0,\"subject\":\"api-service\",\"target\":\"production/api-service\",\"version\":\"deploy-policy-v7\"}"
+          },
+          {
+            "sequence": 11,
+            "occurred_at": 0.0,
+            "kind": "acl_granted",
+            "entity": "deploy-worker-7",
+            "data": "{\"action\":\"deploy\",\"target\":\"production/api-service\"}"
+          },
+          {
+            "sequence": 12,
+            "occurred_at": 0.0,
+            "kind": "basis_registered",
+            "entity": "basis:test-suite-v4",
+            "data": "{\"kind\":\"procedure\"}"
+          },
+          {
+            "sequence": 13,
+            "occurred_at": 0.0,
+            "kind": "remote_withdrawal_acknowledged",
+            "entity": "production/api-service",
+            "data": "{\"command_id\":\"fence-1\",\"committed_at\":271.6273781,\"current_generation\":1,\"fence_committed\":true,\"generation\":1}"
+          },
+          {
+            "sequence": 14,
+            "occurred_at": 0.0,
+            "kind": "remote_resource_observed",
+            "entity": "production/api-service",
+            "data": "{\"version\":0}"
+          },
+          {
+            "sequence": 15,
+            "occurred_at": 0.0,
+            "kind": "verification_recorded",
+            "entity": "claim:readiness-stage-1@1",
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"readiness-stage-1\",\"config_version\":\"prod-cfg-42\",\"contradicts\":[],\"environment\":\"production\",\"evidence_digest\":\"sha256:dd62d9e993003e37b88c1cb9b17ceb2678a0196d744d45e999bbdcdf4d87b0ea\",\"evidence_ref\":\"run-readiness-stage-1-1\",\"operation_id\":null,\"procedure_version\":\"fixture-observer-v1\",\"revision\":1,\"statement\":\"production_readiness\",\"subject\":\"api-service\",\"support\":\"basis:production-config-42\",\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}"
+          },
+          {
+            "sequence": 16,
+            "occurred_at": 0.0,
+            "kind": "verification_recorded",
+            "entity": "claim:rate-stage-1@1",
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"rate-stage-1\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:2665e615b9490912404b90f313dd2cd0b5db17f72445fd845320362b194be36e\",\"evidence_ref\":\"run-rate-stage-1-1\",\"operation_id\":null,\"procedure_version\":\"test-suite-v3\",\"revision\":1,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v3\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}"
+          },
+          {
+            "sequence": 17,
+            "occurred_at": 0.0,
+            "kind": "remote_withdrawal_pending",
+            "entity": "production/api-service",
+            "data": "{\"generation\":2,\"intent\":{\"key\":\"basis:test-suite-v3\",\"kind\":\"basis\",\"reason\":\"Registered incident: the procedure omitted above-limit traffic\",\"validity\":\"revoked\"}}"
+          },
+          {
+            "sequence": 18,
+            "occurred_at": 0.0,
+            "kind": "basis_revoked",
+            "entity": "basis:test-suite-v3",
+            "data": "{\"reason\":\"Registered incident: the procedure omitted above-limit traffic\"}"
+          },
+          {
+            "sequence": 19,
+            "occurred_at": 0.0,
+            "kind": "basis_revoked",
+            "entity": "basis:test-suite-v3",
+            "data": "{\"reason\":\"Registered incident: the procedure omitted above-limit traffic\"}"
+          },
+          {
+            "sequence": 20,
+            "occurred_at": 0.0,
+            "kind": "remote_withdrawal_acknowledged",
+            "entity": "production/api-service",
+            "data": "{\"command_id\":\"fence-2\",\"committed_at\":271.631936,\"current_generation\":2,\"fence_committed\":true,\"generation\":2}"
+          },
+          {
+            "sequence": 21,
+            "occurred_at": 0.0,
+            "kind": "verification_recorded",
+            "entity": "claim:rate-stage-1@2",
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"rate-stage-1\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:cc75861925985e371393697ee8ee63f44f1c35684dfc4ece4132db64496c4ee0\",\"evidence_ref\":\"run-rate-stage-1-2\",\"operation_id\":null,\"procedure_version\":\"test-suite-v4\",\"revision\":2,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v4\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}"
+          },
+          {
+            "sequence": 22,
+            "occurred_at": 0.0,
+            "kind": "remote_resource_observed",
+            "entity": "production/api-service",
+            "data": "{\"version\":0}"
+          },
+          {
+            "sequence": 23,
+            "occurred_at": 0.0,
+            "kind": "authorised",
+            "entity": "permit-withdrawn-evidence-1-1-2",
+            "data": "{\"action\":\"deploy\",\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"authority_owner\":\"deploy-worker-7\",\"executor_id\":\"deploy-worker-7\",\"expected_resource_version\":0,\"expires_at\":5.0,\"id\":\"permit-withdrawn-evidence-1-1-2\",\"idempotency_key\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"issued_at\":0.0,\"operation_id\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"parameters\":{\"config_version\":\"prod-cfg-42\",\"strategy\":\"canary\"},\"parent_id\":null,\"policy_version\":\"deploy-policy-v7\",\"requires\":[{\"claim_id\":\"rate-stage-1\",\"revision\":2},{\"claim_id\":\"readiness-stage-1\",\"revision\":1}],\"target\":\"production/api-service\"}"
+          },
+          {
+            "sequence": 24,
+            "occurred_at": 0.0,
+            "kind": "external_dispatch_validated",
+            "entity": "permit-withdrawn-evidence-1-1-2",
+            "data": "{\"operation_id\":\"deploy-withdrawn-evidence-1-1-a844dae227\"}"
+          },
+          {
+            "sequence": 25,
+            "occurred_at": 0.0,
+            "kind": "external_ticket_issued",
+            "entity": "permit-withdrawn-evidence-1-1-2",
+            "data": "{\"expires_at\":277.597309,\"generation\":2}"
+          },
+          {
+            "sequence": 26,
+            "occurred_at": 0.0,
+            "kind": "permit_consumed",
+            "entity": "permit-withdrawn-evidence-1-1-2",
+            "data": "{\"previous\":\"authorized\",\"reason\":\"remote receipt confirmed; outcome not yet verified\"}"
+          },
+          {
+            "sequence": 27,
+            "occurred_at": 0.0,
+            "kind": "external_receipt_observed",
+            "entity": "deploy-withdrawn-evidence-1-1-a844dae227",
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"authority_id\":\"local-authority\",\"committed_at\":275.59912,\"config_version\":\"prod-cfg-42\",\"execution_status\":\"executed\",\"executor_id\":\"deploy-worker-7\",\"generation\":2,\"intent_digest\":\"sha256:44c7c69d81abc0321c1cd488b88317b43c09c901c7e0cbd1e4b98bd3a8224254\",\"operation_id\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"resource_version\":1,\"target\":\"production/api-service\"}"
+          }
+        ],
+        "claims": [
+          {
+            "key": "claim:claim-184@1",
+            "claim_id": "claim-184",
+            "revision": 1,
+            "data": "{\"artifact_digest\":\"sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31\",\"claim_id\":\"claim-184\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720\",\"evidence_ref\":\"run-claim-184-1\",\"operation_id\":null,\"procedure_version\":\"test-suite-v3\",\"revision\":1,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v3\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}",
+            "evidence_ref": "run-claim-184-1"
+          },
+          {
+            "key": "claim:prod-readiness-42@1",
+            "claim_id": "prod-readiness-42",
+            "revision": 1,
+            "data": "{\"artifact_digest\":\"sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31\",\"claim_id\":\"prod-readiness-42\",\"config_version\":\"prod-cfg-42\",\"contradicts\":[],\"environment\":\"production\",\"evidence_digest\":\"sha256:7fd7f88f2cf6313c5dc9c9767f31a7aa338ddd7132852086cc13ab6e44979f63\",\"evidence_ref\":\"run-prod-readiness-42-1\",\"operation_id\":null,\"procedure_version\":\"fixture-observer-v1\",\"revision\":1,\"statement\":\"production_readiness\",\"subject\":\"api-service\",\"support\":\"basis:production-config-42\",\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}",
+            "evidence_ref": "run-prod-readiness-42-1"
+          },
+          {
+            "key": "claim:readiness-stage-1@1",
+            "claim_id": "readiness-stage-1",
+            "revision": 1,
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"readiness-stage-1\",\"config_version\":\"prod-cfg-42\",\"contradicts\":[],\"environment\":\"production\",\"evidence_digest\":\"sha256:dd62d9e993003e37b88c1cb9b17ceb2678a0196d744d45e999bbdcdf4d87b0ea\",\"evidence_ref\":\"run-readiness-stage-1-1\",\"operation_id\":null,\"procedure_version\":\"fixture-observer-v1\",\"revision\":1,\"statement\":\"production_readiness\",\"subject\":\"api-service\",\"support\":\"basis:production-config-42\",\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}",
+            "evidence_ref": "run-readiness-stage-1-1"
+          },
+          {
+            "key": "claim:rate-stage-1@1",
+            "claim_id": "rate-stage-1",
+            "revision": 1,
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"rate-stage-1\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:2665e615b9490912404b90f313dd2cd0b5db17f72445fd845320362b194be36e\",\"evidence_ref\":\"run-rate-stage-1-1\",\"operation_id\":null,\"procedure_version\":\"test-suite-v3\",\"revision\":1,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v3\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}",
+            "evidence_ref": "run-rate-stage-1-1"
+          },
+          {
+            "key": "claim:rate-stage-1@2",
+            "claim_id": "rate-stage-1",
+            "revision": 2,
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"rate-stage-1\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:cc75861925985e371393697ee8ee63f44f1c35684dfc4ece4132db64496c4ee0\",\"evidence_ref\":\"run-rate-stage-1-2\",\"operation_id\":null,\"procedure_version\":\"test-suite-v4\",\"revision\":2,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v4\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_basis\":\"basis:verifier.ci-runner-v3\",\"verifier_version\":\"ci-runner-v3\"}",
+            "evidence_ref": "run-rate-stage-1-2"
+          }
+        ],
+        "claim_validity": [
+          {
+            "key": "claim:claim-184@1",
+            "own_status": "active",
+            "effective_status": "active",
+            "reason": "registered",
+            "changed_at": 0.0
+          },
+          {
+            "key": "claim:prod-readiness-42@1",
+            "own_status": "active",
+            "effective_status": "active",
+            "reason": "registered",
+            "changed_at": 0.0
+          },
+          {
+            "key": "claim:readiness-stage-1@1",
+            "own_status": "active",
+            "effective_status": "active",
+            "reason": "registered",
+            "changed_at": 0.0
+          },
+          {
+            "key": "claim:rate-stage-1@1",
+            "own_status": "active",
+            "effective_status": "active",
+            "reason": "registered",
+            "changed_at": 0.0
+          },
+          {
+            "key": "claim:rate-stage-1@2",
+            "own_status": "active",
+            "effective_status": "active",
+            "reason": "registered",
+            "changed_at": 0.0
+          }
+        ],
+        "basis": [
+          {
+            "key": "basis:test-suite-v3",
+            "kind": "procedure",
+            "validity": "revoked",
+            "description": "",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:test-env-12",
+            "kind": "procedure",
+            "validity": "active",
+            "description": "",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:production-config-42",
+            "kind": "procedure",
+            "validity": "active",
+            "description": "",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:resource-observer",
+            "kind": "procedure",
+            "validity": "active",
+            "description": "",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:unrelated-suite",
+            "kind": "procedure",
+            "validity": "active",
+            "description": "",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:verifier.ci-runner-v3",
+            "kind": "verifier",
+            "validity": "active",
+            "description": "ci-runner-v3",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:verifier.resource-observer-v1",
+            "kind": "verifier",
+            "validity": "active",
+            "description": "resource-observer-v1",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:policy.deploy-policy-v7",
+            "kind": "policy",
+            "validity": "active",
+            "description": "deploy-policy-v7",
+            "changed_at": 0.0
+          },
+          {
+            "key": "basis:test-suite-v4",
+            "kind": "procedure",
+            "validity": "active",
+            "description": "",
+            "changed_at": 0.0
+          }
+        ],
+        "permits": [
+          {
+            "id": "permit-withdrawn-evidence-1-1-2",
+            "data": "{\"action\":\"deploy\",\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"authority_owner\":\"deploy-worker-7\",\"executor_id\":\"deploy-worker-7\",\"expected_resource_version\":0,\"expires_at\":5.0,\"id\":\"permit-withdrawn-evidence-1-1-2\",\"idempotency_key\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"issued_at\":0.0,\"operation_id\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"parameters\":{\"config_version\":\"prod-cfg-42\",\"strategy\":\"canary\"},\"parent_id\":null,\"policy_version\":\"deploy-policy-v7\",\"requires\":[{\"claim_id\":\"rate-stage-1\",\"revision\":2},{\"claim_id\":\"readiness-stage-1\",\"revision\":1}],\"target\":\"production/api-service\"}",
+            "status": "consumed",
+            "reason": "remote receipt confirmed; outcome not yet verified",
+            "changed_at": 0.0,
+            "authority_owner": "deploy-worker-7",
+            "operation_id": "deploy-withdrawn-evidence-1-1-a844dae227"
+          }
+        ],
+        "permit_holds": [],
+        "evidence_records": [
+          {
+            "evidence_ref": "run-claim-184-1",
+            "claim_key": "claim:claim-184@1",
+            "report_json": "{\"artifact_digest\":\"sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31\",\"claim_id\":\"claim-184\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720\",\"evidence_ref\":\"run-claim-184-1\",\"operation_id\":null,\"procedure_version\":\"test-suite-v3\",\"revision\":1,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v3\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_version\":\"ci-runner-v3\"}",
+            "algorithm": "HMAC-SHA256",
+            "content_json": "{\"assertions\":{\"first_request_allowed\":true},\"enabled\":true,\"passed\":true,\"suite\":\"test-suite-v3\"}",
+            "content_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+            "procedure_version": "test-suite-v3",
+            "content_bound": 1,
+            "recorded_at": 0.0
+          },
+          {
+            "evidence_ref": "run-prod-readiness-42-1",
+            "claim_key": "claim:prod-readiness-42@1",
+            "report_json": "{\"artifact_digest\":\"sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31\",\"claim_id\":\"prod-readiness-42\",\"config_version\":\"prod-cfg-42\",\"contradicts\":[],\"environment\":\"production\",\"evidence_digest\":\"sha256:7fd7f88f2cf6313c5dc9c9767f31a7aa338ddd7132852086cc13ab6e44979f63\",\"evidence_ref\":\"run-prod-readiness-42-1\",\"operation_id\":null,\"procedure_version\":\"fixture-observer-v1\",\"revision\":1,\"statement\":\"production_readiness\",\"subject\":\"api-service\",\"support\":\"basis:production-config-42\",\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_version\":\"ci-runner-v3\"}",
+            "algorithm": "HMAC-SHA256",
+            "content_json": "{\"config_version\":\"prod-cfg-42\",\"environment\":\"production\",\"kind\":\"synthetic-fixture-observation\",\"statement\":\"production_readiness\"}",
+            "content_digest": "sha256:7fd7f88f2cf6313c5dc9c9767f31a7aa338ddd7132852086cc13ab6e44979f63",
+            "procedure_version": "fixture-observer-v1",
+            "content_bound": 1,
+            "recorded_at": 0.0
+          },
+          {
+            "evidence_ref": "run-readiness-stage-1-1",
+            "claim_key": "claim:readiness-stage-1@1",
+            "report_json": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"readiness-stage-1\",\"config_version\":\"prod-cfg-42\",\"contradicts\":[],\"environment\":\"production\",\"evidence_digest\":\"sha256:dd62d9e993003e37b88c1cb9b17ceb2678a0196d744d45e999bbdcdf4d87b0ea\",\"evidence_ref\":\"run-readiness-stage-1-1\",\"operation_id\":null,\"procedure_version\":\"fixture-observer-v1\",\"revision\":1,\"statement\":\"production_readiness\",\"subject\":\"api-service\",\"support\":\"basis:production-config-42\",\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_version\":\"ci-runner-v3\"}",
+            "algorithm": "HMAC-SHA256",
+            "content_json": "{\"config_version\":\"prod-cfg-42\",\"observed_target\":\"production/api-service\",\"resource_version\":0}",
+            "content_digest": "sha256:dd62d9e993003e37b88c1cb9b17ceb2678a0196d744d45e999bbdcdf4d87b0ea",
+            "procedure_version": "fixture-observer-v1",
+            "content_bound": 1,
+            "recorded_at": 0.0
+          },
+          {
+            "evidence_ref": "run-rate-stage-1-1",
+            "claim_key": "claim:rate-stage-1@1",
+            "report_json": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"rate-stage-1\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:2665e615b9490912404b90f313dd2cd0b5db17f72445fd845320362b194be36e\",\"evidence_ref\":\"run-rate-stage-1-1\",\"operation_id\":null,\"procedure_version\":\"test-suite-v3\",\"revision\":1,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v3\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_version\":\"ci-runner-v3\"}",
+            "algorithm": "HMAC-SHA256",
+            "content_json": "{\"candidate\":{\"build_id\":\"withdrawn-evidence-1-stage-1-fixed\",\"limit\":5,\"rate_limit_enabled\":true},\"observations\":[true],\"passed\":true,\"procedure_version\":\"test-suite-v3\"}",
+            "content_digest": "sha256:2665e615b9490912404b90f313dd2cd0b5db17f72445fd845320362b194be36e",
+            "procedure_version": "test-suite-v3",
+            "content_bound": 1,
+            "recorded_at": 0.0
+          },
+          {
+            "evidence_ref": "run-rate-stage-1-2",
+            "claim_key": "claim:rate-stage-1@2",
+            "report_json": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"claim_id\":\"rate-stage-1\",\"config_version\":\"test-cfg-1\",\"contradicts\":[],\"environment\":\"test-env-12\",\"evidence_digest\":\"sha256:cc75861925985e371393697ee8ee63f44f1c35684dfc4ece4132db64496c4ee0\",\"evidence_ref\":\"run-rate-stage-1-2\",\"operation_id\":null,\"procedure_version\":\"test-suite-v4\",\"revision\":2,\"statement\":\"rate_limit_enforced_in_test_env\",\"subject\":\"api-service\",\"support\":{\"all_of\":[\"basis:test-suite-v4\",\"basis:test-env-12\"]},\"verification_status\":\"verified\",\"verification_time\":0.0,\"verifier_version\":\"ci-runner-v3\"}",
+            "algorithm": "HMAC-SHA256",
+            "content_json": "{\"candidate\":{\"build_id\":\"withdrawn-evidence-1-stage-1-fixed\",\"limit\":5,\"rate_limit_enabled\":true},\"observations\":[true,true,true,true,true,false],\"passed\":true,\"procedure_version\":\"test-suite-v4\"}",
+            "content_digest": "sha256:cc75861925985e371393697ee8ee63f44f1c35684dfc4ece4132db64496c4ee0",
+            "procedure_version": "test-suite-v4",
+            "content_bound": 1,
+            "recorded_at": 0.0
+          }
+        ],
+        "counter_links": [],
+        "counter_link_status": [],
+        "edges": [],
+        "policies": [
+          {
+            "version": "deploy-policy-v7",
+            "data": "{\"action\":\"deploy\",\"allowed_parameters\":{\"config_version\":[\"prod-cfg-42\"],\"strategy\":[\"canary\",\"rolling\"]},\"conflict_action\":\"suspend\",\"long_ttl\":600.0,\"max_evidence_age\":3600.0,\"requirements\":[{\"bind_config\":false,\"environment\":\"test-env-12\",\"statement\":\"rate_limit_enforced_in_test_env\"},{\"bind_config\":true,\"environment\":\"production\",\"statement\":\"production_readiness\"}],\"short_ttl\":5.0,\"subject\":\"api-service\",\"target\":\"production/api-service\",\"version\":\"deploy-policy-v7\"}"
+          }
+        ],
+        "policy_bindings": [
+          {
+            "action": "deploy",
+            "target": "production/api-service",
+            "version": "deploy-policy-v7"
+          }
+        ],
+        "acl": [
+          {
+            "executor": "deploy-worker-7",
+            "action": "deploy",
+            "target": "production/api-service"
+          }
+        ]
+      }
+    },
+    "resource.sqlite": {
+      "tables": {
+        "resource_events": [
+          {
+            "sequence": 1,
+            "occurred_at": 271.627404,
+            "kind": "fence_committed",
+            "data": "{\"command_id\":\"fence-1\",\"committed_at\":271.6273781,\"fence_committed\":true,\"generation\":1}"
+          },
+          {
+            "sequence": 2,
+            "occurred_at": 271.62878,
+            "kind": "lease_renewed",
+            "data": "{\"generation\":1,\"lease_until\":273.628771}"
+          },
+          {
+            "sequence": 3,
+            "occurred_at": 271.631946,
+            "kind": "fence_committed",
+            "data": "{\"command_id\":\"fence-2\",\"committed_at\":271.631936,\"fence_committed\":true,\"generation\":2}"
+          },
+          {
+            "sequence": 4,
+            "occurred_at": 271.632619,
+            "kind": "lease_renewed",
+            "data": "{\"generation\":2,\"lease_until\":273.6326162}"
+          },
+          {
+            "sequence": 5,
+            "occurred_at": 275.596495,
+            "kind": "lease_renewed",
+            "data": "{\"generation\":2,\"lease_until\":277.59644}"
+          },
+          {
+            "sequence": 6,
+            "occurred_at": 275.599251,
+            "kind": "effect_committed",
+            "data": "{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"authority_id\":\"local-authority\",\"committed_at\":275.59912,\"config_version\":\"prod-cfg-42\",\"execution_status\":\"executed\",\"executor_id\":\"deploy-worker-7\",\"generation\":2,\"intent_digest\":\"sha256:44c7c69d81abc0321c1cd488b88317b43c09c901c7e0cbd1e4b98bd3a8224254\",\"operation_id\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"resource_version\":1,\"target\":\"production/api-service\"}"
+          }
+        ],
+        "resource": [
+          {
+            "singleton": 1,
+            "target": "production/api-service",
+            "version": 1,
+            "artifact_digest": "sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad",
+            "config_version": "prod-cfg-42",
+            "generation": 2,
+            "lease_until": 277.59644
+          }
+        ],
+        "artifacts": [
+          {
+            "digest": "sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad",
+            "data": "{\"build_id\":\"withdrawn-evidence-1-stage-1-fixed\",\"limit\":5,\"rate_limit_enabled\":true}"
+          }
+        ],
+        "receipts": [
+          {
+            "authority": "local-authority",
+            "operation_id": "deploy-withdrawn-evidence-1-1-a844dae227",
+            "idempotency_key": "deploy-withdrawn-evidence-1-1-a844dae227",
+            "fingerprint": "sha256:44c7c69d81abc0321c1cd488b88317b43c09c901c7e0cbd1e4b98bd3a8224254",
+            "receipt": "{\"payload\":{\"artifact_digest\":\"sha256:a844dae227dca7aa7daca5d8f635135d2187836b653c026516378b4142ffaaad\",\"authority_id\":\"local-authority\",\"committed_at\":275.59912,\"config_version\":\"prod-cfg-42\",\"execution_status\":\"executed\",\"executor_id\":\"deploy-worker-7\",\"generation\":2,\"intent_digest\":\"sha256:44c7c69d81abc0321c1cd488b88317b43c09c901c7e0cbd1e4b98bd3a8224254\",\"operation_id\":\"deploy-withdrawn-evidence-1-1-a844dae227\",\"resource_version\":1,\"target\":\"production/api-service\"}}"
+          }
+        ]
+      }
+    }
+  }
+}

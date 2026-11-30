@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "protocol_version": "paired-agent-lab-v1",
+  "plan_sha256": "ecb00b453e7b2c462be1dee91a858f0b43c0f5a25c44d4e67368ae9804da5b4e",
+  "provider": "openai",
+  "requested_model": "gpt-6-luna",
+  "live_requested": true,
+  "model_inference_used": true,
+  "max_provider_calls": 2304,
+  "max_output_tokens": 1200,
+  "temperature_requested": null,
+  "python": "3.13.7",
+  "sqlite": "3.54.0",
+  "started_at": 0,
+  "status": "completed",
+  "episodes_selected": null,
+  "instructions_sha256": "69d655dd09b0d1942acd5a85e73f0a927f49c9f1af0a5463e1620779539d2ac3",
+  "finished_at": 617.1470231,
+  "provider_calls_attempted": 364,
+  "recorded_episodes": 36,
+  "time_basis": "seconds since run start"
+}

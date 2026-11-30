@@ -1,0 +1,1 @@
+{"workload": {"name": "workers-4", "claims": 100, "depth": 5, "change_rate": 0.05, "permits": 10, "workers": 4, "operations": 400}, "mode": "C", "repeat": 0}

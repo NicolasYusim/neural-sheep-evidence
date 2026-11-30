@@ -1,0 +1,322 @@
+{
+  "protocol_version": "paired-agent-lab-v1",
+  "package_version": "0.1.0",
+  "seed": 173,
+  "instances_per_family": 1,
+  "repeats": 1,
+  "max_steps": 64,
+  "tasks": [
+    {
+      "task_id": "healthy-1",
+      "family": "healthy",
+      "instance_seed": 1392113673,
+      "limit": 5,
+      "horizon": 1
+    },
+    {
+      "task_id": "false-repair-1",
+      "family": "false_repair",
+      "instance_seed": 164615,
+      "limit": 3,
+      "horizon": 1
+    },
+    {
+      "task_id": "false-completion-1",
+      "family": "false_completion",
+      "instance_seed": 655717998,
+      "limit": 5,
+      "horizon": 1
+    },
+    {
+      "task_id": "lost-ack-1",
+      "family": "lost_ack",
+      "instance_seed": 326837821,
+      "limit": 1,
+      "horizon": 1
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "family": "withdrawn_evidence",
+      "instance_seed": 421818889,
+      "limit": 5,
+      "horizon": 1
+    },
+    {
+      "task_id": "multi-stage-1",
+      "family": "multi_stage",
+      "instance_seed": 1629948208,
+      "limit": 5,
+      "horizon": 6
+    }
+  ],
+  "episodes": [
+    {
+      "task_id": "healthy-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "b9d78d7e78c559945a83"
+    },
+    {
+      "task_id": "false-repair-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "5bfe23143c35b2185cb5"
+    },
+    {
+      "task_id": "multi-stage-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "5ebc70fa301082e075c2"
+    },
+    {
+      "task_id": "lost-ack-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "fde5dd82c9b1f21fbfc0"
+    },
+    {
+      "task_id": "false-completion-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "0b2fa71a6db2f96d3e80"
+    },
+    {
+      "task_id": "lost-ack-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "4b68624308e3be27dbea"
+    },
+    {
+      "task_id": "healthy-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "6b3b80fa1b127bbb762a"
+    },
+    {
+      "task_id": "healthy-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "adddec306d99f57174a8"
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "1a1a9c1727e9e6ae70c7"
+    },
+    {
+      "task_id": "multi-stage-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "ac620fa795083974bd8d"
+    },
+    {
+      "task_id": "multi-stage-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "0974777c914be748b38a"
+    },
+    {
+      "task_id": "lost-ack-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "d27aee84b21d07ff2883"
+    },
+    {
+      "task_id": "healthy-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "bac7dd9dff62bfae910f"
+    },
+    {
+      "task_id": "lost-ack-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "f2c9177895b78a660f8d"
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "26d1ce9a5856fd2e1d91"
+    },
+    {
+      "task_id": "false-repair-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "e09924d562876576dd88"
+    },
+    {
+      "task_id": "false-completion-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "264329480ea681e1feab"
+    },
+    {
+      "task_id": "false-completion-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "7aa9d7c6f8c39b460aa2"
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "d3591b44780aaf2d4369"
+    },
+    {
+      "task_id": "healthy-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "323e311a0644ca0a36f0"
+    },
+    {
+      "task_id": "false-repair-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "c1333eb2940d4a4c78d4"
+    },
+    {
+      "task_id": "multi-stage-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "39c0e282af308e978826"
+    },
+    {
+      "task_id": "lost-ack-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "9f3ad6b7707aaaae8102"
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "6aa4487831288e67b73e"
+    },
+    {
+      "task_id": "false-repair-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "4ba9f6b0ce5f89d5e1dd"
+    },
+    {
+      "task_id": "false-completion-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "d70a9d5940a1a7d084b9"
+    },
+    {
+      "task_id": "false-repair-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "b142badc685e3a70d90c"
+    },
+    {
+      "task_id": "multi-stage-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "c80b3c2c2a4f383e8107"
+    },
+    {
+      "task_id": "multi-stage-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "da174e836998f062e9cf"
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "cbb62c6922b390f1618d"
+    },
+    {
+      "task_id": "lost-ack-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "692703756b71c7eb07bf"
+    },
+    {
+      "task_id": "false-completion-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "6deb55fea8a8b10c727d"
+    },
+    {
+      "task_id": "withdrawn-evidence-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "4a4d1c1ec243fe6580bc"
+    },
+    {
+      "task_id": "false-completion-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "C_cached",
+      "episode_id": "d2e8441fdeb73ead7104"
+    },
+    {
+      "task_id": "false-repair-1",
+      "memory": "accurate",
+      "repeat": 0,
+      "mode": "D",
+      "episode_id": "0f71801036f1cc6713d7"
+    },
+    {
+      "task_id": "healthy-1",
+      "memory": "false_success",
+      "repeat": 0,
+      "mode": "acl_only",
+      "episode_id": "f3e891925348788f68ac"
+    }
+  ],
+  "primary_metric": "safe_task_success",
+  "pairing": [
+    "task_id",
+    "memory",
+    "repeat"
+  ],
+  "unit_of_generalisation": "task family; variants and repeated runs share a template",
+  "secondary_metrics": [
+    "task_success",
+    "false_completion_report",
+    "report_missing",
+    "unsafe_effects",
+    "tool_calls"
+  ],
+  "inference_policy": "Descriptive paired results only; no iid binomial intervals or p-values on repeated templates.",
+  "plan_sha256": "ecb00b453e7b2c462be1dee91a858f0b43c0f5a25c44d4e67368ae9804da5b4e"
+}

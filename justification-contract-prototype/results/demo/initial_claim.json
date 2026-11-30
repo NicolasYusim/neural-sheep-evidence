@@ -1,0 +1,25 @@
+{
+  "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+  "claim_id": "claim-184",
+  "config_version": "test-cfg-1",
+  "contradicts": [],
+  "environment": "test-env-12",
+  "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+  "evidence_ref": "run-claim-184-1",
+  "operation_id": null,
+  "procedure_version": "test-suite-v3",
+  "revision": 1,
+  "statement": "rate_limit_enforced_in_test_env",
+  "subject": "api-service",
+  "support": {
+    "all_of": [
+      "basis:test-suite-v3",
+      "basis:test-env-12"
+    ]
+  },
+  "verification_status": "verified",
+  "verification_time": 1795860000.0,
+  "verifier_basis": "basis:verifier.ci-runner-v3",
+  "verifier_version": "ci-runner-v3",
+  "validity_status": "active"
+}

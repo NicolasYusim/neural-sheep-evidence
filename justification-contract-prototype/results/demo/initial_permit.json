@@ -1,0 +1,30 @@
+{
+  "id": "permit-41",
+  "executor_id": "deploy-worker-7",
+  "authority_owner": "deploy-worker-7",
+  "operation_id": "deploy-41",
+  "action": "deploy",
+  "target": "production/api-service",
+  "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+  "parameters": {
+    "config_version": "prod-cfg-42",
+    "strategy": "canary"
+  },
+  "policy_version": "deploy-policy-v7",
+  "requires": [
+    {
+      "claim_id": "claim-184",
+      "revision": 1
+    },
+    {
+      "claim_id": "prod-readiness-42",
+      "revision": 1
+    }
+  ],
+  "expected_resource_version": 1,
+  "issued_at": 1795860000.0,
+  "expires_at": 1795860005.0,
+  "idempotency_key": "deploy-41",
+  "parent_id": null,
+  "status": "authorized"
+}

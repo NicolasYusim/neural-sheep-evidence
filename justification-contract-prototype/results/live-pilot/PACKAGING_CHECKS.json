@@ -1,0 +1,25 @@
+{
+  "package_version": "0.1.0",
+  "runtime_source_matches_supplied_archive": true,
+  "unit_tests": {
+    "run": 145,
+    "failures": 0,
+    "errors": 0,
+    "python": "3.13.5",
+    "sqlite": "3.46.1"
+  },
+  "public_episode_files": 36,
+  "source_database_exports": 72,
+  "private_reasoning_and_credential_field_scan_matches": 0,
+  "credential_pattern_scan_matches": 0,
+  "original_top_level_inputs_byte_identical": false,
+  "original_source_audit_issues": [],
+  "offline_public_verifier_passed": true,
+  "negative_checks": [
+    "Modified aggregate file rejected by publication manifest.",
+    "Modified transcript rejected by publication manifest."
+  ],
+  "new_model_calls": 0,
+  "security_audit_complete": false,
+  "public_time_basis": "seconds since run start"
+}

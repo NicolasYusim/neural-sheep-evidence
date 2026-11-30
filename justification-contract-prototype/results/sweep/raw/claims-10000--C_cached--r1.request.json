@@ -1,0 +1,1 @@
+{"workload": {"name": "claims-10000", "claims": 10000, "depth": 5, "change_rate": 0.05, "permits": 10, "workers": 1, "operations": 400}, "mode": "C_cached", "repeat": 1}

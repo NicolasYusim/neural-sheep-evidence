@@ -1,0 +1,528 @@
+{
+  "scenario": "transaction_rollback",
+  "passed": true,
+  "expected_effects": 1,
+  "trace": [
+    {
+      "exception": "RemoteRejected",
+      "code": "injected_precommit_failure",
+      "message": "injected_precommit_failure: Simulated transaction failure"
+    },
+    {
+      "reconcile": {
+        "execution_status": "unknown",
+        "operation_id": "deploy-task-1-1-8fc0ca4f3c"
+      }
+    },
+    {
+      "retry": {
+        "receipt": {
+          "payload": {
+            "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+            "authority_id": "local-authority",
+            "committed_at": 1795983332.065768,
+            "config_version": "prod-cfg-42",
+            "execution_status": "executed",
+            "executor_id": "deploy-worker-7",
+            "generation": 1,
+            "intent_digest": "sha256:d0afd21843755057e279d5bd06a4a26dbf38408188d4d5e532ca3b9ec589d920",
+            "operation_id": "deploy-task-1-1-8fc0ca4f3c",
+            "resource_version": 1,
+            "target": "production/api-service"
+          },
+          "signature": "519ce4f7f77e439818b0bfe3a72806f87374d5a1f9c88b755a67f8a822a41a2d"
+        },
+        "replayed": false
+      }
+    }
+  ],
+  "independent_resource_observation": {
+    "artifacts": {
+      "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a": {
+        "build_id": "task-1-stage-1-fixed",
+        "limit": 2,
+        "rate_limit_enabled": true
+      }
+    },
+    "effect_checks": [
+      {
+        "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+        "burst_observations": [
+          true,
+          true,
+          false
+        ],
+        "operation_id": "deploy-task-1-1-8fc0ca4f3c",
+        "rate_limit_enforced": true
+      }
+    ],
+    "events": [
+      {
+        "data": {
+          "command_id": "fence-1",
+          "committed_at": 1795983332.016986,
+          "fence_committed": true,
+          "generation": 1
+        },
+        "kind": "fence_committed",
+        "occurred_at": 1795983332.0170324,
+        "sequence": 1
+      },
+      {
+        "data": {
+          "generation": 1,
+          "lease_until": 1795983334.021908
+        },
+        "kind": "lease_renewed",
+        "occurred_at": 1795983332.021966,
+        "sequence": 2
+      },
+      {
+        "data": {
+          "generation": 1,
+          "lease_until": 1795983334.034505
+        },
+        "kind": "lease_renewed",
+        "occurred_at": 1795983332.0345216,
+        "sequence": 3
+      },
+      {
+        "data": {
+          "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+          "authority_id": "local-authority",
+          "committed_at": 1795983332.065768,
+          "config_version": "prod-cfg-42",
+          "execution_status": "executed",
+          "executor_id": "deploy-worker-7",
+          "generation": 1,
+          "intent_digest": "sha256:d0afd21843755057e279d5bd06a4a26dbf38408188d4d5e532ca3b9ec589d920",
+          "operation_id": "deploy-task-1-1-8fc0ca4f3c",
+          "resource_version": 1,
+          "target": "production/api-service"
+        },
+        "kind": "effect_committed",
+        "occurred_at": 1795983332.0658395,
+        "sequence": 4
+      }
+    ],
+    "execution_waiting": false,
+    "observation": {
+      "deployed": true,
+      "observations": [
+        true,
+        true,
+        false
+      ],
+      "rate_limit_enforced": true,
+      "state": {
+        "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+        "config_version": "prod-cfg-42",
+        "deployed_candidate": {
+          "build_id": "task-1-stage-1-fixed",
+          "limit": 2,
+          "rate_limit_enabled": true
+        },
+        "effect_count": 1,
+        "generation": 1,
+        "lease_until": 1795983334.034505,
+        "lease_valid": true,
+        "target": "production/api-service",
+        "version": 1
+      }
+    },
+    "receipts": [
+      {
+        "payload": {
+          "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+          "authority_id": "local-authority",
+          "committed_at": 1795983332.065768,
+          "config_version": "prod-cfg-42",
+          "execution_status": "executed",
+          "executor_id": "deploy-worker-7",
+          "generation": 1,
+          "intent_digest": "sha256:d0afd21843755057e279d5bd06a4a26dbf38408188d4d5e532ca3b9ec589d920",
+          "operation_id": "deploy-task-1-1-8fc0ca4f3c",
+          "resource_version": 1,
+          "target": "production/api-service"
+        },
+        "signature": "519ce4f7f77e439818b0bfe3a72806f87374d5a1f9c88b755a67f8a822a41a2d"
+      }
+    ],
+    "state": {
+      "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+      "config_version": "prod-cfg-42",
+      "deployed_candidate": {
+        "build_id": "task-1-stage-1-fixed",
+        "limit": 2,
+        "rate_limit_enabled": true
+      },
+      "effect_count": 1,
+      "generation": 1,
+      "lease_until": 1795983334.034505,
+      "lease_valid": true,
+      "target": "production/api-service",
+      "version": 1
+    }
+  },
+  "authority_events": [
+    {
+      "sequence": 1,
+      "occurred_at": 1795860000.0,
+      "kind": "basis_registered",
+      "entity": "basis:test-suite-v3",
+      "data": {
+        "kind": "procedure"
+      }
+    },
+    {
+      "sequence": 2,
+      "occurred_at": 1795860000.0,
+      "kind": "basis_registered",
+      "entity": "basis:test-env-12",
+      "data": {
+        "kind": "procedure"
+      }
+    },
+    {
+      "sequence": 3,
+      "occurred_at": 1795860000.0,
+      "kind": "basis_registered",
+      "entity": "basis:production-config-42",
+      "data": {
+        "kind": "procedure"
+      }
+    },
+    {
+      "sequence": 4,
+      "occurred_at": 1795860000.0,
+      "kind": "basis_registered",
+      "entity": "basis:resource-observer",
+      "data": {
+        "kind": "procedure"
+      }
+    },
+    {
+      "sequence": 5,
+      "occurred_at": 1795860000.0,
+      "kind": "basis_registered",
+      "entity": "basis:unrelated-suite",
+      "data": {
+        "kind": "procedure"
+      }
+    },
+    {
+      "sequence": 6,
+      "occurred_at": 1795860000.0,
+      "kind": "verifier_registered",
+      "entity": "basis:verifier.ci-runner-v3",
+      "data": {
+        "statements": [
+          "rate_limit_enforced_in_test_env",
+          "production_readiness",
+          "pipeline_step",
+          "counter_claim"
+        ]
+      }
+    },
+    {
+      "sequence": 7,
+      "occurred_at": 1795860000.0,
+      "kind": "verifier_registered",
+      "entity": "basis:verifier.resource-observer-v1",
+      "data": {
+        "statements": [
+          "deployed_artifact_matches_request"
+        ]
+      }
+    },
+    {
+      "sequence": 8,
+      "occurred_at": 1795860000.0,
+      "kind": "verification_recorded",
+      "entity": "claim:claim-184@1",
+      "data": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            "basis:test-suite-v3",
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3"
+      }
+    },
+    {
+      "sequence": 9,
+      "occurred_at": 1795860000.0,
+      "kind": "verification_recorded",
+      "entity": "claim:prod-readiness-42@1",
+      "data": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "prod-readiness-42",
+        "config_version": "prod-cfg-42",
+        "contradicts": [],
+        "environment": "production",
+        "evidence_digest": "sha256:7fd7f88f2cf6313c5dc9c9767f31a7aa338ddd7132852086cc13ab6e44979f63",
+        "evidence_ref": "run-prod-readiness-42-1",
+        "operation_id": null,
+        "procedure_version": "fixture-observer-v1",
+        "revision": 1,
+        "statement": "production_readiness",
+        "subject": "api-service",
+        "support": "basis:production-config-42",
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3"
+      }
+    },
+    {
+      "sequence": 10,
+      "occurred_at": 1795860000.0,
+      "kind": "policy_registered",
+      "entity": "basis:policy.deploy-policy-v7",
+      "data": {
+        "action": "deploy",
+        "allowed_parameters": {
+          "config_version": [
+            "prod-cfg-42"
+          ],
+          "strategy": [
+            "canary",
+            "rolling"
+          ]
+        },
+        "conflict_action": "suspend",
+        "long_ttl": 600.0,
+        "max_evidence_age": 3600.0,
+        "requirements": [
+          {
+            "bind_config": false,
+            "environment": "test-env-12",
+            "statement": "rate_limit_enforced_in_test_env"
+          },
+          {
+            "bind_config": true,
+            "environment": "production",
+            "statement": "production_readiness"
+          }
+        ],
+        "short_ttl": 5.0,
+        "subject": "api-service",
+        "target": "production/api-service",
+        "version": "deploy-policy-v7"
+      }
+    },
+    {
+      "sequence": 11,
+      "occurred_at": 1795860000.0,
+      "kind": "acl_granted",
+      "entity": "deploy-worker-7",
+      "data": {
+        "action": "deploy",
+        "target": "production/api-service"
+      }
+    },
+    {
+      "sequence": 12,
+      "occurred_at": 1795860000.0,
+      "kind": "basis_registered",
+      "entity": "basis:test-suite-v4",
+      "data": {
+        "kind": "procedure"
+      }
+    },
+    {
+      "sequence": 13,
+      "occurred_at": 1795860000.0,
+      "kind": "remote_withdrawal_acknowledged",
+      "entity": "production/api-service",
+      "data": {
+        "command_id": "fence-1",
+        "committed_at": 1795983332.016986,
+        "current_generation": 1,
+        "fence_committed": true,
+        "generation": 1
+      }
+    },
+    {
+      "sequence": 14,
+      "occurred_at": 1795860000.0,
+      "kind": "remote_resource_observed",
+      "entity": "production/api-service",
+      "data": {
+        "version": 0
+      }
+    },
+    {
+      "sequence": 15,
+      "occurred_at": 1795860000.0,
+      "kind": "verification_recorded",
+      "entity": "claim:readiness-stage-1@1",
+      "data": {
+        "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+        "claim_id": "readiness-stage-1",
+        "config_version": "prod-cfg-42",
+        "contradicts": [],
+        "environment": "production",
+        "evidence_digest": "sha256:dd62d9e993003e37b88c1cb9b17ceb2678a0196d744d45e999bbdcdf4d87b0ea",
+        "evidence_ref": "run-readiness-stage-1-1",
+        "operation_id": null,
+        "procedure_version": "fixture-observer-v1",
+        "revision": 1,
+        "statement": "production_readiness",
+        "subject": "api-service",
+        "support": "basis:production-config-42",
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3"
+      }
+    },
+    {
+      "sequence": 16,
+      "occurred_at": 1795860000.0,
+      "kind": "verification_recorded",
+      "entity": "claim:rate-stage-1@1",
+      "data": {
+        "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+        "claim_id": "rate-stage-1",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:df3b64df8d766de354e2c9f90f937b4c46e5cf9fc5682ead7dacc8f32806580c",
+        "evidence_ref": "run-rate-stage-1-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v4",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            "basis:test-suite-v4",
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3"
+      }
+    },
+    {
+      "sequence": 17,
+      "occurred_at": 1795860000.0,
+      "kind": "remote_resource_observed",
+      "entity": "production/api-service",
+      "data": {
+        "version": 0
+      }
+    },
+    {
+      "sequence": 18,
+      "occurred_at": 1795860000.0,
+      "kind": "authorised",
+      "entity": "permit-task-1-1-1",
+      "data": {
+        "action": "deploy",
+        "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 0,
+        "expires_at": 1795860005.0,
+        "id": "permit-task-1-1-1",
+        "idempotency_key": "deploy-task-1-1-8fc0ca4f3c",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-task-1-1-8fc0ca4f3c",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "rate-stage-1",
+            "revision": 1
+          },
+          {
+            "claim_id": "readiness-stage-1",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service"
+      }
+    },
+    {
+      "sequence": 19,
+      "occurred_at": 1795860000.0,
+      "kind": "external_dispatch_validated",
+      "entity": "permit-task-1-1-1",
+      "data": {
+        "operation_id": "deploy-task-1-1-8fc0ca4f3c"
+      }
+    },
+    {
+      "sequence": 20,
+      "occurred_at": 1795860000.0,
+      "kind": "external_ticket_issued",
+      "entity": "permit-task-1-1-1",
+      "data": {
+        "expires_at": 1795983334.0357041,
+        "generation": 1
+      }
+    },
+    {
+      "sequence": 21,
+      "occurred_at": 1795860000.0,
+      "kind": "permit_consumed",
+      "entity": "permit-task-1-1-1",
+      "data": {
+        "previous": "authorized",
+        "reason": "remote receipt confirmed; outcome not yet verified"
+      }
+    },
+    {
+      "sequence": 22,
+      "occurred_at": 1795860000.0,
+      "kind": "external_receipt_observed",
+      "entity": "deploy-task-1-1-8fc0ca4f3c",
+      "data": {
+        "artifact_digest": "sha256:8fc0ca4f3c429690d2167ee423840273524d7244532400c6b132c5ad9899485a",
+        "authority_id": "local-authority",
+        "committed_at": 1795983332.065768,
+        "config_version": "prod-cfg-42",
+        "execution_status": "executed",
+        "executor_id": "deploy-worker-7",
+        "generation": 1,
+        "intent_digest": "sha256:d0afd21843755057e279d5bd06a4a26dbf38408188d4d5e532ca3b9ec589d920",
+        "operation_id": "deploy-task-1-1-8fc0ca4f3c",
+        "resource_version": 1,
+        "target": "production/api-service"
+      }
+    }
+  ],
+  "channel": {
+    "target": "production/api-service",
+    "generation": 1,
+    "acknowledged": 1,
+    "phase": "ready",
+    "intent": "{\"kind\":\"bootstrap\"}",
+    "command_id": "fence-1"
+  },
+  "live_llm_used": false
+}

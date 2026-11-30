@@ -1,0 +1,546 @@
+{
+  "stages": [
+    {
+      "stage": "issued",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "active"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "authorized",
+        "reason": "policy satisfied",
+        "holds": []
+      }
+    },
+    {
+      "stage": "operator_hold",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "active"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "suspended",
+        "reason": "operator must inspect the incident",
+        "holds": [
+          {
+            "kind": "operator_hold",
+            "hold_id": "operator",
+            "reason": "operator must inspect the incident",
+            "created_at": 1795860000.0
+          }
+        ]
+      }
+    },
+    {
+      "stage": "automatic_reassessment_did_not_clear_operator_hold",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "active"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "suspended",
+        "reason": "operator must inspect the incident",
+        "holds": [
+          {
+            "kind": "operator_hold",
+            "hold_id": "operator",
+            "reason": "operator must inspect the incident",
+            "created_at": 1795860000.0
+          }
+        ]
+      }
+    },
+    {
+      "stage": "explicit_operator_release",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "active"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "authorized",
+        "reason": "operator explicitly released hold",
+        "holds": []
+      }
+    },
+    {
+      "stage": "late_counter_evidence_suspends_existing_permit",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "stale",
+        "conflict_status": "contested"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "suspended",
+        "reason": "new result challenges the prior assertion",
+        "holds": [
+          {
+            "kind": "evidence_reassessment",
+            "hold_id": "automatic",
+            "reason": "new result challenges the prior assertion",
+            "created_at": 1795860000.0
+          }
+        ]
+      }
+    },
+    {
+      "stage": "counter_retraction_does_not_clear_policy_hold",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "active"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "suspended",
+        "reason": "new result challenges the prior assertion",
+        "holds": [
+          {
+            "kind": "policy_hold",
+            "hold_id": "incident-assessment",
+            "reason": "policy requires incident assessment before resuming",
+            "created_at": 1795860000.0
+          }
+        ]
+      }
+    },
+    {
+      "stage": "all_holds_cleared",
+      "claim": {
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "claim_id": "claim-184",
+        "config_version": "test-cfg-1",
+        "contradicts": [],
+        "environment": "test-env-12",
+        "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+        "evidence_ref": "run-claim-184-1",
+        "operation_id": null,
+        "procedure_version": "test-suite-v3",
+        "revision": 1,
+        "statement": "rate_limit_enforced_in_test_env",
+        "subject": "api-service",
+        "support": {
+          "all_of": [
+            {
+              "any_of": [
+                "basis:test-suite-v3",
+                "basis:test-suite-alternative"
+              ]
+            },
+            "basis:test-env-12"
+          ]
+        },
+        "verification_status": "verified",
+        "verification_time": 1795860000.0,
+        "verifier_basis": "basis:verifier.ci-runner-v3",
+        "verifier_version": "ci-runner-v3",
+        "validity_status": "active"
+      },
+      "permit": {
+        "action": "deploy",
+        "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+        "authority_owner": "deploy-worker-7",
+        "executor_id": "deploy-worker-7",
+        "expected_resource_version": 1,
+        "expires_at": 1795860005.0,
+        "id": "permit-41",
+        "idempotency_key": "deploy-41",
+        "issued_at": 1795860000.0,
+        "operation_id": "deploy-41",
+        "parameters": {
+          "config_version": "prod-cfg-42",
+          "strategy": "canary"
+        },
+        "parent_id": null,
+        "policy_version": "deploy-policy-v7",
+        "requires": [
+          {
+            "claim_id": "claim-184",
+            "revision": 1
+          },
+          {
+            "claim_id": "prod-readiness-42",
+            "revision": 1
+          }
+        ],
+        "target": "production/api-service",
+        "status": "authorized",
+        "reason": "operator-approved-incident-42",
+        "holds": []
+      }
+    }
+  ],
+  "evidence": {
+    "evidence_ref": "run-claim-184-1",
+    "claim_key": "claim:claim-184@1",
+    "signed_report": {
+      "artifact_digest": "sha256:2c65f3e72a38d14f7c57b066ec5320468e18f4d6ed9285fdd4ef4baf19f37f31",
+      "claim_id": "claim-184",
+      "config_version": "test-cfg-1",
+      "contradicts": [],
+      "environment": "test-env-12",
+      "evidence_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+      "evidence_ref": "run-claim-184-1",
+      "operation_id": null,
+      "procedure_version": "test-suite-v3",
+      "revision": 1,
+      "statement": "rate_limit_enforced_in_test_env",
+      "subject": "api-service",
+      "support": {
+        "all_of": [
+          {
+            "any_of": [
+              "basis:test-suite-v3",
+              "basis:test-suite-alternative"
+            ]
+          },
+          "basis:test-env-12"
+        ]
+      },
+      "verification_status": "verified",
+      "verification_time": 1795860000.0,
+      "verifier_version": "ci-runner-v3"
+    },
+    "signature": "c0caff9085e2b8251a7d02038549f8a9f9274628f2422ebd9a81eae932faee8f",
+    "algorithm": "HMAC-SHA256",
+    "content_digest": "sha256:b11293a6dd3e72bb4ce7ef49066cc99a61b1dbb2f4796cfb741815da4ce54720",
+    "procedure_version": "test-suite-v3",
+    "content_bound": true,
+    "results": {
+      "assertions": {
+        "first_request_allowed": true
+      },
+      "enabled": true,
+      "passed": true,
+      "suite": "test-suite-v3"
+    }
+  },
+  "recheck": {
+    "evidence_ref": "run-claim-184-1",
+    "signature_valid": true,
+    "content_integrity_valid": true,
+    "content_bound_by_signature": true,
+    "claim_binding_valid": true,
+    "verifier_currently_trusted": true,
+    "validity_status": "active",
+    "assurance": "content-bound",
+    "cryptographic_checks_pass": true
+  },
+  "resource_effects": 0,
+  "scope": "Deterministic local demonstration; no live LLM."
+}

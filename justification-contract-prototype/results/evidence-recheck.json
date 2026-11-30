@@ -1,0 +1,11 @@
+{
+  "evidence_ref": "run-claim-184-1",
+  "signature_valid": true,
+  "content_integrity_valid": true,
+  "content_bound_by_signature": true,
+  "claim_binding_valid": true,
+  "verifier_currently_trusted": true,
+  "validity_status": "revoked",
+  "assurance": "content-bound",
+  "cryptographic_checks_pass": true
+}

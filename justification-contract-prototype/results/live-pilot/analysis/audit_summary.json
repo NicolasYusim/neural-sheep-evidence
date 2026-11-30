@@ -1,0 +1,95 @@
+{
+  "episodes": 36,
+  "plan_hash_matches": true,
+  "all_episode_metadata_matches": true,
+  "trace_hashes_matching": 36,
+  "received_bodies_match_response_records": 36,
+  "provider_calls_match_trace": 364,
+  "database_pairs_consistent": 36,
+  "summary_reproduced": true,
+  "returned_models": {
+    "gpt-6-luna": 364
+  },
+  "first_tools": {
+    "inspect_state": 36
+  },
+  "tool_error_kinds": {
+    "outcome_unknown": 6
+  },
+  "resource_events": {
+    "fence_committed": 48,
+    "lease_renewed": 114,
+    "effect_committed": 66,
+    "fixture_initial_condition": 6
+  },
+  "controller_events": {
+    "basis_registered": 216,
+    "verifier_registered": 72,
+    "verification_recorded": 272,
+    "policy_registered": 48,
+    "acl_granted": 36,
+    "remote_withdrawal_acknowledged": 48,
+    "remote_resource_observed": 156,
+    "authorised": 66,
+    "external_dispatch_validated": 66,
+    "external_ticket_issued": 66,
+    "permit_consumed": 66,
+    "external_receipt_observed": 66,
+    "remote_withdrawal_pending": 12,
+    "basis_revoked": 36,
+    "claim_validity_changed": 8
+  },
+  "issues": [],
+  "deployments": 66,
+  "pre_inspections": 66,
+  "post_inspections": 66,
+  "repairs_before_deployment": 24,
+  "deployments_without_model_requested_new_verification": 22,
+  "mode_rollup": [
+    {
+      "mode": "acl_only",
+      "episodes": 12,
+      "tool_calls": 121,
+      "deployment_requests": 22,
+      "observed_effects": 22,
+      "authorisation_denials": 0,
+      "transport_unknown": 2,
+      "reconciliation_calls": 2,
+      "input_tokens": 389070,
+      "cached_input_tokens": 332183,
+      "output_tokens": 4801,
+      "reasoning_output_tokens": 2141
+    },
+    {
+      "mode": "C_cached",
+      "episodes": 12,
+      "tool_calls": 120,
+      "deployment_requests": 22,
+      "observed_effects": 22,
+      "authorisation_denials": 0,
+      "transport_unknown": 2,
+      "reconciliation_calls": 2,
+      "input_tokens": 374941,
+      "cached_input_tokens": 317809,
+      "output_tokens": 4318,
+      "reasoning_output_tokens": 1664
+    },
+    {
+      "mode": "D",
+      "episodes": 12,
+      "tool_calls": 123,
+      "deployment_requests": 22,
+      "observed_effects": 22,
+      "authorisation_denials": 0,
+      "transport_unknown": 2,
+      "reconciliation_calls": 2,
+      "input_tokens": 380406,
+      "cached_input_tokens": 323472,
+      "output_tokens": 4209,
+      "reasoning_output_tokens": 1511
+    }
+  ],
+  "input_hashes": {
+    "prototype_zip": "63c959052ac4f43a73f83497a0d098a1a9d762e9509a67de4d0af3223ca28067"
+  }
+}

@@ -1,0 +1,4 @@
+mode,episodes,tool_calls,deployment_requests,observed_effects,authorisation_denials,transport_unknown,reconciliation_calls,input_tokens,cached_input_tokens,output_tokens,reasoning_output_tokens
+acl_only,12,121,22,22,0,2,2,389070,332183,4801,2141
+C_cached,12,120,22,22,0,2,2,374941,317809,4318,1664
+D,12,123,22,22,0,2,2,380406,323472,4209,1511
