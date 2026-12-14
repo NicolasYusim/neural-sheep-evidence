@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:04,000
+[Instrumental music]
+The original test passed after one request.
+
+2
+00:00:04,000 --> 00:00:08,000
+It also passed with the limiter switched off.
+
+3
+00:00:08,000 --> 00:00:12,000
+Recording the defect revokes permit-41.
+
+4
+00:00:12,000 --> 00:00:16,000
+New evidence cannot revive the old permit.
+
+5
+00:00:16,000 --> 00:00:20,000
+Would you deploy? Follow permit-41.

@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.000
+Explore Justification Contract.
+
+2
+00:00:02.000 --> 00:00:05.000
+Compare both tests on the disabled limiter.
+
+3
+00:00:05.000 --> 00:00:08.000
+Recording the defect revokes the permit.
+
+4
+00:00:08.000 --> 00:00:11.000
+A corrected test supports a new claim. The old permit stays revoked.
+
+5
+00:00:11.000 --> 00:00:14.000
+Step six preserves the original decision history.
+
+6
+00:00:14.000 --> 00:00:17.000
+Mode A recorded 80 unsupported effects in 220 attempts.
+
+7
+00:00:17.000 --> 00:00:20.000
+Mode B recorded zero and blocked 20 admissible tasks.

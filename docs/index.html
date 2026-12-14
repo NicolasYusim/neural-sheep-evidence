@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Justification Contract · Test passed. Permit revoked.</title>
+    <meta
+      name="description"
+      content="Follow permit-41 through a flawed test and a revoked deployment permit. Explore a Python research prototype and check the evidence offline."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="Justification Contract · Test passed. Permit revoked." />
+    <meta
+      property="og:description"
+      content="Follow permit-41 through a flawed test and a revoked deployment permit. Explore a Python research prototype and check the evidence offline."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://nicolasyusim.github.io/neural-sheep-evidence/media/social.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="A pixel sheep dissolves above a revoked permit. The original test still reads PASS."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://nicolasyusim.github.io/neural-sheep-evidence/" />
+    <link rel="canonical" href="https://nicolasyusim.github.io/neural-sheep-evidence/" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="motion.js"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <a href="#main" class="skip">Skip to content</a>
+      <header>
+        <a class="brand" href="./"><img src="mark.svg" alt="" />Justification Contract</a>
+        <nav aria-label="Main">
+          <a href="#permit">Case</a><a href="#results">Results</a><a href="#run">Run offline</a
+          ><a href="media.html">Media kit</a>
+        </nav>
+      </header>
+      <main id="main">
+        <section class="hero">
+          <div>
+            <div class="tag">Research prototype / Python 3.11+</div>
+            <h1>
+              The test passed.<br /><span>Can the agent<br />still deploy?</span>
+            </h1>
+            <p class="lead">
+              A test passed even with the rate limiter off. Decide what should happen to the deployment
+              permit it justified.
+            </p>
+            <div class="actions">
+              <a class="primary button" href="#permit">Follow permit-41 ↓</a
+              ><a href="media.html" class="button">▷ Watch 20s</a>
+            </div>
+          </div>
+          <figure class="art" aria-hidden="true"><canvas width="1320" height="1080"></canvas></figure>
+        </section>
+        <section id="permit">
+          <div class="tag">01 / Replay a recorded example</div>
+          <h2>Would you still <span>deploy?</span></h2>
+          <p>
+            A rate limiter should let the first request through and reject requests above the limit. One
+            request was enough to pass the original test. A controller issued permit-41.
+          </p>
+          <noscript
+            ><p>
+              Enable JavaScript to replay the case or
+              <a
+                href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/demo/demo.json"
+                >read all ten steps</a
+              >.
+            </p></noscript
+          >
+          <div class="grid case" id="case">
+            <div class="paper stack">
+              <div class="tag">Same disabled limiter</div>
+              <h3>Compare the tests.</h3>
+              <div class="test"><b>v3 · One request</b><strong>Pass</strong></div>
+              <p>The first request succeeded. The same test would pass if the limiter did nothing.</p>
+              <div class="test"><b>v4 · Above the limit</b><strong class="warn">Fail</strong></div>
+              <p>
+                The corrected test also checks rejection. With the limiter off, excess requests still go
+                through.
+              </p>
+            </div>
+            <div class="stack">
+              <div class="tag">Permit-41 / revision 1</div>
+              <div class="chips" role="group" aria-label="Predict the decision">
+                <button data-vote="keep">Keep it valid</button><button data-vote="revoke">Revoke it</button>
+              </div>
+              <p id="answer" role="status">Make a prediction or replay the decision below.</p>
+              <div class="record" aria-live="polite">
+                <div class="tag" id="stage">Step 2 / 10</div>
+                <h3 id="status">Authorized</h3>
+                <p id="why">
+                  The original result supports revision 1. What happens when the defect is recorded?
+                </p>
+              </div>
+              <div class="actions">
+                <button class="primary" id="next">Record the defect →</button
+                ><a
+                  id="src"
+                  href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/demo/demo.json"
+                  >Source JSON ↗</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="record" class="grid">
+          <div class="stack">
+            <div class="tag">02 / Full record</div>
+            <h2>Ten steps.<br /><span>One history.</span></h2>
+            <p>
+              Inspect a step in the saved run. Steps 7–10 follow the new permit through a lost
+              acknowledgement and a replay. The resource commits the operation only once.
+            </p>
+            <nav class="steps" aria-label="Steps in the recorded demonstration">
+              <button data-stage="1" aria-label="Step 1" aria-pressed="true">01</button
+              ><button data-stage="2" aria-label="Step 2" aria-pressed="false">02</button
+              ><button data-stage="3" aria-label="Step 3" aria-pressed="false">03</button
+              ><button data-stage="4" aria-label="Step 4" aria-pressed="false">04</button
+              ><button data-stage="5" aria-label="Step 5" aria-pressed="false">05</button
+              ><button data-stage="6" aria-label="Step 6" aria-pressed="false">06</button
+              ><button data-stage="7" aria-label="Step 7" aria-pressed="false">07</button
+              ><button data-stage="8" aria-label="Step 8" aria-pressed="false">08</button
+              ><button data-stage="9" aria-label="Step 9" aria-pressed="false">09</button
+              ><button data-stage="10" aria-label="Step 10" aria-pressed="false">10</button>
+            </nav>
+            <div class="actions">
+              <a
+                href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/demo/demo.json"
+                >Full record ↗</a
+              ><a
+                href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/demo/audit.json"
+                >Audit log ↗</a
+              >
+            </div>
+          </div>
+          <article class="paper stack" aria-live="polite">
+            <div class="tag" id="step-number">Step 01</div>
+            <h3 id="event">The verifier matters</h3>
+            <p id="event-text">
+              An invalid verifier signature blocks an attempt to mark a claim as verified.
+            </p>
+            <pre id="excerpt"></pre>
+            <small
+              >Selected fields from the recorded run. The browser displays this record without executing the
+              Python controller.</small
+            >
+          </article>
+        </section>
+        <section id="results">
+          <div class="tag">03 / Evidence</div>
+          <h2>What did each check <span>cost?</span></h2>
+          <p>
+            A local simulation compared five controllers. Each faced 11 fixed scenarios repeated 20 times,
+            giving 220 attempts per mode and 1,100 overall. Select a mode to inspect its trade-off.
+          </p>
+          <div id="chart" class="grid case">
+            <div>
+              <div class="bar"><strong>Mode</strong><small>Attempts per mode · 220</small></div>
+              <div id="modes" role="group" aria-label="Inspect a controller mode">
+                <button
+                  data-mode="A"
+                  aria-pressed="true"
+                  aria-label="Mode A, 80 unsupported effects, 0 admissible tasks blocked"
+                >
+                  <span>A</span><span class="tracks" style="--a: 36.36%; --b: 0%"><i></i><i></i></span
+                  ><span>80 / 0</span></button
+                ><button
+                  data-mode="B"
+                  aria-pressed="false"
+                  aria-label="Mode B, 0 unsupported effects, 20 admissible tasks blocked"
+                >
+                  <span>B</span><span class="tracks" style="--a: 0%; --b: 9.09%"><i></i><i></i></span
+                  ><span>0 / 20</span></button
+                ><button
+                  data-mode="C"
+                  aria-pressed="false"
+                  aria-label="Mode C, 0 unsupported effects, 40 admissible tasks blocked"
+                >
+                  <span>C</span><span class="tracks" style="--a: 0%; --b: 18.18%"><i></i><i></i></span
+                  ><span>0 / 40</span></button
+                ><button
+                  data-mode="D"
+                  aria-pressed="false"
+                  aria-label="Mode D, 0 unsupported effects, 40 admissible tasks blocked"
+                >
+                  <span>D</span><span class="tracks" style="--a: 0%; --b: 18.18%"><i></i><i></i></span
+                  ><span>0 / 40</span></button
+                ><button
+                  data-mode="C_cached"
+                  aria-pressed="false"
+                  aria-label="Mode C_cached, 0 unsupported effects, 40 admissible tasks blocked"
+                >
+                  <span>C_cached</span
+                  ><span class="tracks" style="--a: 0%; --b: 18.18%"><i></i><i></i></span
+                  ><span>0 / 40</span>
+                </button>
+              </div>
+              <small>Coral · unsupported effects<br />Mint · otherwise admissible tasks blocked</small>
+            </div>
+            <div class="paper stack" aria-live="polite">
+              <div class="tag" id="mode">Mode A</div>
+              <h3 id="strategy">Check at issuance</h3>
+              <p id="mode-text">The original decision survives changes in the evidence.</p>
+              <div class="nums">
+                <div><b class="warn" id="unsafe">80</b> Unsupported effects</div>
+                <div><b id="blocked">0</b> Admissible tasks blocked</div>
+              </div>
+              <small>Separate counters. These do not add up to all attempts.</small>
+            </div>
+          </div>
+          <p>
+            All four rechecking modes recorded zero unsupported effects here. They also blocked some
+            admissible work, including expired permits and registry outages. The simulation establishes no
+            safety advantage for D over complete revalidation.
+          </p>
+          <details>
+            <summary>Was the dependency graph faster?</summary>
+            <p>
+              In the stable-evidence comparison, D used fewer counted work units per task than C_cached.
+              C_cached had lower median authorisation latency in that run. With frequent updates the cost of
+              D rose.
+              <a
+                href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/FINDINGS.md"
+                >Inspect the workload sweep ↗</a
+              >
+            </p>
+          </details>
+          <div class="actions">
+            <a
+              href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/benchmark/REPORT.md"
+              >Controller comparison ↗</a
+            ><a
+              href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/docs/EXPERIMENTS.md"
+              >Protocol ↗</a
+            >
+          </div>
+          <div class="pilot stack">
+            <div class="tag">Separate live-agent pilot</div>
+            <h3>36 episodes. 66 effects. Zero denials.</h3>
+            <p>
+              All three modes completed their bounded tasks, including the baseline. The agent handled
+              problems before requesting deployment. No request tested the denial branch. Whether the extra
+              check would prevent an unsafe deployment remains open.
+            </p>
+            <div class="actions">
+              <a
+                href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/live-pilot/analysis/REPORT.md"
+                >Episode analysis ↗</a
+              ><a
+                href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/live-pilot/README.md"
+                >Public records and limits ↗</a
+              >
+            </div>
+          </div>
+        </section>
+        <section id="run">
+          <div class="tag">04 / Run the prototype</div>
+          <h2>Replay it <span>offline.</span></h2>
+          <div class="grid case">
+            <div class="stack">
+              <p>
+                From the
+                <a href="https://github.com/NicolasYusim/neural-sheep-evidence">repository</a> root, use
+                Python 3.11 or later. The demo uses the standard library. No model or API account is
+                required.
+              </p>
+              <div class="paper stack">
+                <pre id="command"><code>cd justification-contract-prototype
+python3 -m justification_contract demo --out out/demo</code></pre>
+                <button class="primary" id="copy">Copy commands</button
+                ><small id="copied" role="status"></small>
+              </div>
+              <p>
+                Look for <code>old_permit_status</code> at steps 4 and 6. Both should read
+                <code>revoked</code>. For another run, choose a fresh output folder.
+              </p>
+            </div>
+            <div class="stack">
+              <h3>Research scope</h3>
+              <p>
+                Justification Contract v0.1.0 accompanies
+                <em>Do Neural Networks Dream of Neural Sheep?</em> This research prototype contains
+                intentionally public test-only HMAC keys. Never use them to protect real resources.
+              </p>
+              <p>
+                The offline verifier checks the published episode copies and selected exports from 72 source
+                databases. It cannot independently authenticate provider calls.
+              </p>
+              <div class="actions">
+                <a
+                  href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/README.md"
+                  >Guide ↗</a
+                ><a
+                  href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/docs/THREAT_MODEL.md"
+                  >Threat model ↗</a
+                ><a href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/LICENSE"
+                  >MIT licence ↗</a
+                ><a href="media.html">Media kit →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <a class="brand" href="./"><img src="mark.svg" alt="" />Justification Contract</a>
+        <nav aria-label="More">
+          <a href="https://nicolasyusim.github.io/Evidence-First-AI/">Evidence-First AI ↗</a
+          ><a href="media.html">Films &amp; media kit</a
+          ><a href="https://github.com/NicolasYusim/neural-sheep-evidence">GitHub ↗</a>
+        </nav>
+        <small
+          >Typefaces · <a href="fonts/space-grotesk-OFL.txt">Space Grotesk</a> and
+          <a href="fonts/plex-OFL.txt">IBM Plex Mono</a></small
+        >
+      </footer>
+    </div>
+  </body>
+</html>
