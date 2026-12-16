@@ -69,15 +69,14 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-[Evidence-First AI][family] · [Films and captions][film] · [Download the media kit][kit]
+[Evidence-First AI][family]
 
 [Original cover illustration](assets/neural-sheep.png) generated with OpenAI’s ChatGPT.
 
 [case]: https://nicolasyusim.github.io/neural-sheep-evidence/#permit
 [record]: https://nicolasyusim.github.io/neural-sheep-evidence/#record
 [results]: https://nicolasyusim.github.io/neural-sheep-evidence/#results
-[film]: https://nicolasyusim.github.io/neural-sheep-evidence/media.html
-[kit]: https://nicolasyusim.github.io/neural-sheep-evidence/media/press.zip
+[film]: https://nicolasyusim.github.io/neural-sheep-evidence/#watch
 [family]: https://nicolasyusim.github.io/Evidence-First-AI/#research
 [json]: justification-contract-prototype/results/demo/demo.json
 [log]: justification-contract-prototype/results/demo/audit.json

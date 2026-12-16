@@ -32,6 +32,7 @@
     <script defer src="art.js"></script>
     <script defer src="app.js"></script>
     <script defer src="motion.js"></script>
+    <script defer src="player.js"></script>
   </head>
   <body>
     <div class="wrap">
@@ -39,8 +40,7 @@
       <header>
         <a class="brand" href="./"><img src="mark.svg" alt="" />Justification Contract</a>
         <nav aria-label="Main">
-          <a href="#permit">Case</a><a href="#results">Results</a><a href="#run">Run offline</a
-          ><a href="media.html">Media kit</a>
+          <a href="#permit">Case</a><a href="#results">Results</a><a href="#run">Run offline</a>
         </nav>
       </header>
       <main id="main">
@@ -56,7 +56,7 @@
             </p>
             <div class="actions">
               <a class="primary button" href="#permit">Follow permit-41 ↓</a
-              ><a href="media.html" class="button">▷ Watch 20s</a>
+              ><a id="watch" data-film="launch" href="media/launch.mp4" class="button">▷ Watch 20s</a>
             </div>
           </div>
           <figure class="art" aria-hidden="true"><canvas width="1320" height="1080"></canvas></figure>
@@ -140,7 +140,7 @@
               ><a
                 href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/results/demo/audit.json"
                 >Audit log ↗</a
-              >
+              ><a id="walkthrough" data-film="walkthrough" href="media/walkthrough.mp4">Watch the replay</a>
             </div>
           </div>
           <article class="paper stack" aria-live="polite">
@@ -304,8 +304,7 @@ python3 -m justification_contract demo --out out/demo</code></pre>
                   href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/justification-contract-prototype/docs/THREAT_MODEL.md"
                   >Threat model ↗</a
                 ><a href="https://github.com/NicolasYusim/neural-sheep-evidence/blob/main/LICENSE"
-                  >MIT licence ↗</a
-                ><a href="media.html">Media kit →</a>
+                  >MIT licence ↗</a>
               </div>
             </div>
           </div>
@@ -315,7 +314,6 @@ python3 -m justification_contract demo --out out/demo</code></pre>
         <a class="brand" href="./"><img src="mark.svg" alt="" />Justification Contract</a>
         <nav aria-label="More">
           <a href="https://nicolasyusim.github.io/Evidence-First-AI/">Evidence-First AI ↗</a
-          ><a href="media.html">Films &amp; media kit</a
           ><a href="https://github.com/NicolasYusim/neural-sheep-evidence">GitHub ↗</a>
         </nav>
         <small
@@ -324,5 +322,14 @@ python3 -m justification_contract demo --out out/demo</code></pre>
         >
       </footer>
     </div>
+    <dialog id="film" aria-labelledby="film-title">
+      <form method="dialog" class="bar">
+        <strong id="film-title">Overview</strong>
+        <button autofocus>Close</button>
+      </form>
+      <video controls playsinline preload="none" aria-labelledby="film-title">
+        <track kind="captions" srclang="en" label="English" />
+      </video>
+    </dialog>
   </body>
 </html>

@@ -1,41 +1,54 @@
-const player = document.querySelector('video')
-const buttons = document.querySelectorAll('[data-key]')
-const films = {
-  launch: ['Launch film', 'landscape', '20s · 1920 × 1080 · Music'],
-  vertical: ['Vertical film', 'portrait', '15s · 1080 × 1920 · Music'],
-  walkthrough: ['Browser walkthrough', 'walkthrough', '20s · 1280 × 800 · Silent'],
-  loop: ['Silent loop', 'cover', '5s · 960 × 510 · Silent'],
-}
-function choose(key) {
-  if (!Object.hasOwn(films, key)) key = 'launch'
-  const [title, poster, detail] = films[key]
-  for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.key === key))
-  player.pause()
-  player.parentNode.dataset.format = key
-  player.setAttribute('aria-label', title)
-  player.src = 'media/' + key + '.mp4'
-  player.poster = 'media/' + poster + '.jpg'
-  player.loop = key === 'loop' && !matchMedia('(prefers-reduced-motion: reduce)').matches
-  const track = document.createElement('track')
-  track.kind = 'captions'
-  track.srclang = 'en'
-  track.label = 'English'
-  track.src = 'media/' + key + '.vtt'
-  player.replaceChildren(track)
-  document.getElementById('description').textContent = detail
-  for (const ext of ['mp4', 'vtt', 'srt']) {
-    const link = document.getElementById(ext)
-    link.href = 'media/' + key + '.' + ext
-    link.download = 'neural-sheep-evidence-' + key + '.' + ext
+{
+  const dialog = document.getElementById('film')
+  const video = dialog.querySelector('video')
+  const links = Array.from(document.querySelectorAll('a[data-film]'))
+  const activeLink = () => links.find((link) => '#' + link.id === location.hash)
+
+  function showFilm(link) {
+    const key = link.dataset.film
+    const walkthrough = key === 'walkthrough'
+    dialog.dataset.format = key
+    document.getElementById('film-title').textContent = walkthrough ? 'Walkthrough' : 'Overview'
+    video.poster = walkthrough ? 'media/walkthrough.jpg' : 'media/landscape.jpg'
+    video.src = link.href
+    video.querySelector('track').src = 'media/' + key + '.vtt'
+    if (!dialog.open) dialog.showModal()
   }
-  player.load()
+
+  if (typeof dialog.showModal === 'function') {
+    for (const link of links) {
+      link.setAttribute('aria-haspopup', 'dialog')
+      link.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+        event.preventDefault()
+        showFilm(link)
+        video.play().catch(() => {
+          // Native playback controls remain available if autoplay is blocked.
+        })
+      })
+    }
+
+    dialog.addEventListener('close', () => {
+      video.pause()
+      video.removeAttribute('src')
+      video.querySelector('track').removeAttribute('src')
+      video.load()
+      const link = activeLink()
+      if (link) {
+        history.replaceState(history.state, '', location.pathname + location.search)
+        link.focus({ preventScroll: true })
+      }
+    })
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close()
+    })
+
+    function followLink() {
+      const link = activeLink()
+      if (link) showFilm(link)
+      else if (dialog.open) dialog.close()
+    }
+    window.addEventListener('hashchange', followLink)
+    followLink()
+  }
 }
-for (const b of buttons)
-  b.addEventListener('click', () => {
-    history.replaceState(null, '', '#' + b.dataset.key)
-    choose(b.dataset.key)
-  })
-window.addEventListener('hashchange', () => {
-  if (Object.hasOwn(films, location.hash.slice(1))) choose(location.hash.slice(1))
-})
-choose(location.hash.slice(1))
